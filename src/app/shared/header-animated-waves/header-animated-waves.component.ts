@@ -1,44 +1,40 @@
-import { Component, OnInit } from '@angular/core';
-import { NavigationEnd, Router } from '@angular/router';
-import { filter } from 'rxjs';
+import { Component, OnDestroy, OnInit } from '@angular/core';
+import { Subject, takeUntil } from 'rxjs';
+import { LanguageService } from 'src/app/core/services/language.service';
+import { ThemeService } from 'src/app/core/services/theme.service';
 import { IButtonConfig } from '../horizontal-button-list/horizontal-button-list.component';
 
 @Component({
   selector: 'header-animated-waves',
   templateUrl: './header-animated-waves.component.html',
-  styleUrls: ['./header-animated-waves.component.scss']
+  styleUrls: ['./header-animated-waves.component.scss'],
 })
-export class HeaderAnimatedWavesComponent implements OnInit {
-
-  routeName?: string;
-  buttons?: Array<IButtonConfig>;
+export class HeaderAnimatedWavesComponent implements OnInit, OnDestroy {
+  buttons: Array<IButtonConfig> = [];
+  private readonly destroy$ = new Subject<void>();
 
   constructor(
-    private router : Router
-  ) { }
+    public languageService: LanguageService,
+    public themeService: ThemeService
+  ) {}
 
   ngOnInit(): void {
-    this.getRouteName();
-    this.getButtons();
+    this.languageService.lang$
+      .pipe(takeUntil(this.destroy$))
+      .subscribe(() => this.updateButtons());
   }
 
-  getButtons(){
+  ngOnDestroy(): void {
+    this.destroy$.next();
+    this.destroy$.complete();
+  }
+
+  private updateButtons(): void {
+    const nav = this.languageService.t.nav;
     this.buttons = [
-      {title: 'Home', route: '', active: false},
-      {title: 'CV', route: 'cv', active: false},
-    ]
+      { title: nav.home, route: '/' },
+      { title: nav.cv, route: '/cv' },
+      { title: nav.projects, route: '/projects' },
+    ];
   }
-
-  getRouteName(){
-    this.router.events.pipe(filter((e): e is NavigationEnd => e instanceof NavigationEnd)).subscribe(res => {
-      if (this.router.url == '/') {
-        this.routeName = 'HOME'
-      } else {
-        this.routeName = window.location.pathname.slice(1).toUpperCase();
-      }
-      
-    })
-    
-  }
-
 }

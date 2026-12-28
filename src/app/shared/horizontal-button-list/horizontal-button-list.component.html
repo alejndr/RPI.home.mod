@@ -1,9 +1,12 @@
-<div class="flex flex-col sm:flex-row justify-between gap-4">
-  <div class=""
-    *ngFor="let button of buttons" (click)="goTo(button)">
-    <a style="cursor: pointer;" [class.active]="button.active">
-      <span>{{button.title}}</span>
-      <div class="liquid"></div>
-    </a>
-  </div>
-</div>
+<nav class="flex flex-wrap justify-center gap-3 sm:gap-4" aria-label="Primary navigation">
+  <a
+    *ngFor="let button of buttons"
+    [routerLink]="button.route"
+    routerLinkActive="active"
+    [routerLinkActiveOptions]="{ exact: button.route === '/' }"
+    class="nav-pill"
+  >
+    <span>{{ button.title }}</span>
+    <div class="liquid" aria-hidden="true"></div>
+  </a>
+</nav>

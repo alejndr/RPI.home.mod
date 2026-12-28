@@ -1,50 +1,27 @@
-﻿
+﻿# Ignacio Alejandro de la Maza Villalba
 
-## Formación:
+Desarrollador Fullstack · Angular · TypeScript · REST APIs
 
-   Grado medio Sistemas Microinformáticos y Redes
-    
--   Grado superior Desarrollo de Aplicaciones Web
-    
--   Conocimientos en desarrollo de software con:
-	-  		Javascript
-	-  	 	Typescript
-	-  		Angular 10+
-	-   	RXJS
-	-   	NGRX
-    
--   Conocimientos en
-	-   	HTML5
-	-   	CSS
-	-  		SCSS
-	-   	Bootstrap
-	-   	Tailwind CSS
+- Email: alejandro.iamv@gmail.com
+- LinkedIn: https://www.linkedin.com/in/alejandoiamv
+- GitHub: https://github.com/alejndr
 
--   Conocimientos en administración de bases de datos:
-	-   	mySQL
-	-   	SQL Server
-	-   	MongoDB
-    
--   Conocimientos básicos de Docker
--   Conocimientos básicos de RPA con UiPath
--   Conocimientos básicos de testing
--   Principios de trabajo en metodologías Agile
-    
+## Experiencia
 
-# Experiencia:
+- **Novatec (2023 – Actualidad):** Implementación de proyectos Fullstack.
+- **PFS Group (2020 – 2023):** Implementación y optimización de proyectos Frontend Angular orientados al ámbito asegurador (REST APIs, Micro Frontends, MVC).
+- **Viewnext (2020):** Bugfixing sobre aplicaciones orientadas a la sanidad pública.
+- **Full Speed Systems AG (2019 – 2020):** Administración y desarrollo de custom-scripts para el ERP de Oracle Netsuite.
+- **Avanade (2018 – 2019):** Desarrollo de aplicaciones en la plataforma low-code K2 para el ámbito asegurador.
 
-   **Avanade 2018-2019:** Desarrollo de aplicaciones en la plataforma low-code K2 para el ámbito asegurador
-    
--   **Full Speed Systems AG 2019-2020:** Administración y desarrollo de custom-scripts para el ERP de Oracle Netsuite
-    
--   **Viewnext 2020-2020:** Bugfixing sobre aplicaciones orientadas a las sanidad pública
-    
--   **PFS Group 2020-Actualidad:** Implementación de proyectos Frontend Angular orientados al ámbito asegurador
-    
--   Integración de aplicaciones web con microservicios REST APIs.
-    
--   Implementación de apps con patrón de diseño Micro Frontends
-    
--   Implementación de apps con patrón de diseño MVC
-    
--   Optimización de aplicaciones Angular
+## Formación
+
+- **Grado Superior:** Desarrollo de Aplicaciones Web
+- **Grado Medio:** Sistemas Microinformáticos y Redes
+
+## Conocimientos técnicos
+
+- **Frontend:** JavaScript, TypeScript, Angular 10+, RxJS, NgRx, HTML5, CSS, SCSS, Bootstrap, Tailwind CSS
+- **Bases de datos:** MySQL, SQL Server, MongoDB
+- **Arquitectura y metodología:** REST APIs, Micro Frontends, MVC, Optimización Angular, Agile
+- **Herramientas (básico):** Docker, Testing, RPA con UiPath, Git, Nginx

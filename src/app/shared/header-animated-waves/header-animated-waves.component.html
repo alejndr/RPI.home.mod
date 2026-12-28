@@ -1,35 +1,62 @@
-<!--Hey! This is the original version
-of Simple CSS Waves-->
+<header class="header">
+  <!-- Top utility controls: ES/EN & Dark Mode -->
+  <div class="flex items-center justify-end gap-2 px-4 pt-4 sm:px-6">
+    <button
+      type="button"
+      (click)="languageService.toggleLanguage()"
+      [attr.aria-label]="languageService.t.nav.switchLang"
+      class="inline-flex items-center gap-1.5 rounded-full bg-white/15 px-3 py-1.5 text-xs font-semibold tracking-wider text-white backdrop-blur-sm transition hover:bg-white/25 focus:outline-none focus:ring-2 focus:ring-white/60"
+    >
+      <span [class.opacity-60]="(languageService.lang$ | async) !== 'es'">ES</span>
+      <span class="opacity-40">/</span>
+      <span [class.opacity-60]="(languageService.lang$ | async) !== 'en'">EN</span>
+    </button>
 
-<div class="header">
+    <button
+      type="button"
+      (click)="themeService.toggleTheme()"
+      [attr.aria-label]="(themeService.isDark$ | async) ? languageService.t.nav.switchToLight : languageService.t.nav.switchToDark"
+      class="inline-flex h-8 w-8 items-center justify-center rounded-full bg-white/15 text-white backdrop-blur-sm transition hover:bg-white/25 focus:outline-none focus:ring-2 focus:ring-white/60"
+    >
+      <!-- Sun icon (shown in dark mode) -->
+      <svg *ngIf="themeService.isDark$ | async" xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+      </svg>
+      <!-- Moon icon (shown in light mode) -->
+      <svg *ngIf="!(themeService.isDark$ | async)" xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+      </svg>
+    </button>
+  </div>
 
-  <!--Content before waves-->
-  <div class="flex flex-row justify-center aspect-auto p-10 rounded-b-lg">
-    <!-- Title -->
-    <!-- <div class="text-2xl font-bold text-slate-100" style="height: 50px;">
-      {{routeName}}
-    </div> -->
-  
-    <!-- Buttons -->
+  <!-- Navigation Buttons -->
+  <div class="flex flex-row justify-center px-4 pt-4 pb-8 sm:pb-10">
     <button-list [buttons]="buttons"></button-list>
   </div>
 
-  <!--Waves Container-->
+  <!-- Waves Container -->
   <div>
-    <svg class="waves" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
-      viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto">
+    <svg
+      class="waves"
+      xmlns="http://www.w3.org/2000/svg"
+      xmlns:xlink="http://www.w3.org/1999/xlink"
+      viewBox="0 24 150 28"
+      preserveAspectRatio="none"
+      shape-rendering="auto"
+      aria-hidden="true"
+    >
       <defs>
-        <path id="gentle-wave" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" />
+        <path
+          id="gentle-wave"
+          d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z"
+        />
       </defs>
       <g class="parallax">
-        <use xlink:href="#gentle-wave" x="48" y="0" fill="rgba(255,255,255,0.7" />
-        <use xlink:href="#gentle-wave" x="48" y="3" fill="rgba(255,255,255,0.5)" />
-        <use xlink:href="#gentle-wave" x="48" y="5" fill="rgba(255,255,255,0.3)" />
-        <use xlink:href="#gentle-wave" x="48" y="7" fill="#fff" />
+        <use xlink:href="#gentle-wave" x="48" y="0" class="wave-layer-1" />
+        <use xlink:href="#gentle-wave" x="48" y="3" class="wave-layer-2" />
+        <use xlink:href="#gentle-wave" x="48" y="5" class="wave-layer-3" />
+        <use xlink:href="#gentle-wave" x="48" y="7" class="wave-layer-4" />
       </g>
     </svg>
   </div>
-  <!--Waves end-->
-
-</div>
-<!--Header ends-->
+</header>
