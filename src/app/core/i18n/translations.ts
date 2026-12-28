@@ -95,7 +95,7 @@ export interface TranslationSchema {
 export const TRANSLATIONS: Record<Lang, TranslationSchema> = {
   es: {
     titles: {
-      home: 'Alejndr | Desarrollador Fullstack',
+      home: 'Alejndr | Desarrollador Frontend',
       cv: 'CV | Ignacio Alejandro de la Maza',
       projects: 'Proyectos | Alejndr',
     },
@@ -110,7 +110,7 @@ export const TRANSLATIONS: Record<Lang, TranslationSchema> = {
     home: {
       badge: 'Disponible para conectar',
       greeting: 'Hola, soy Ignacio Alejandro',
-      role: 'Desarrollador Fullstack especializado en Angular & TypeScript',
+      role: 'Desarrollador Frontend especializado en Angular & TypeScript',
       summary:
         'Construyo aplicaciones web modernas, escalables y bien estructuradas. Experiencia en el sector automovilístico, asegurador, ERP, sanidad pública y arquitecturas Micro Frontends.',
       ctaCv: 'Ver CV',
@@ -134,24 +134,24 @@ export const TRANSLATIONS: Record<Lang, TranslationSchema> = {
       ],
       aboutTitle: 'Más allá del código',
       aboutText:
-        'Soy de Málaga y, cuando cierro el editor, me encanta perderme en un buen libro —sobre todo de ciencia ficción y terror—, sacar a la mesa juegos de mesa densos y complejos o descubrir videojuegos poco conocidos. Tengo dos perros con los que disfruto saliendo a caminar por la naturaleza y, si hay que elegir comida, siempre me pierdo por la cocina japonesa y china.',
+        'Soy de Málaga y cuando cierro el editor, me encanta perderme en un buen libro —sobre todo de ciencia ficción y terror—, sacar a la mesa juegos de mesa densos y complejos o descubrir videojuegos poco conocidos. Tengo dos perros con los que disfruto saliendo a caminar por la naturaleza y si hay que elegir comida, siempre me pierdo por la cocina japonesa y china.',
     },
     cv: {
       title: 'Ignacio Alejandro de la Maza Villalba',
-      subtitle: 'Desarrollador Fullstack · Angular · TypeScript · REST APIs',
+      subtitle: 'Desarrollador Frontend · Angular · TypeScript · REST APIs',
       downloadPdf: 'Descargar PDF',
       copyEmail: 'Copiar email',
       emailCopied: 'Email copiado',
       linkedin: 'LinkedIn',
       summaryTitle: 'Perfil profesional',
       summaryText:
-        'Desarrollador de software con experiencia desde 2018 en proyectos Fullstack y Frontend Angular. Enfocado en crear interfaces rápidas, código mantenible e integraciones limpias con microservicios.',
+        'Desarrollador de software con experiencia desde 2018 en proyectos Frontend Angular. Enfocado en crear interfaces rápidas, código mantenible e integraciones limpias con microservicios.',
       experienceTitle: 'Experiencia profesional',
       presentBadge: 'Actual',
       experience: [
         {
           company: 'Novatec',
-          role: 'Desarrollador Fullstack',
+          role: 'Desarrollador Frontend',
           period: '2023 – Actualidad',
           current: true,
           description: 'Implementación y evolución de proyectos para una reconocida compañia del sector automovilístico en su servicio post venta.',
@@ -245,7 +245,7 @@ export const TRANSLATIONS: Record<Lang, TranslationSchema> = {
   },
   en: {
     titles: {
-      home: 'Alejndr | Fullstack Developer',
+      home: 'Alejndr | Frontend Developer',
       cv: 'CV | Ignacio Alejandro de la Maza',
       projects: 'Projects | Alejndr',
     },
@@ -260,7 +260,7 @@ export const TRANSLATIONS: Record<Lang, TranslationSchema> = {
     home: {
       badge: 'Open to connect',
       greeting: "Hi, I'm Ignacio Alejandro",
-      role: 'Fullstack Developer specializing in Angular & TypeScript',
+      role: 'Frontend Developer specializing in Angular & TypeScript',
       summary:
         'I build modern, scalable, and well-structured web applications. I have experience in the automotive, insurance, ERP, and public health sectors, as well as with micro-frontend architectures.',
       ctaCv: 'View CV',
@@ -288,20 +288,20 @@ export const TRANSLATIONS: Record<Lang, TranslationSchema> = {
     },
     cv: {
       title: 'Ignacio Alejandro de la Maza Villalba',
-      subtitle: 'Fullstack Developer · Angular · TypeScript · REST APIs',
+      subtitle: 'Frontend Developer · Angular · TypeScript · REST APIs',
       downloadPdf: 'Download PDF',
       copyEmail: 'Copy email',
       emailCopied: 'Email copied',
       linkedin: 'LinkedIn',
       summaryTitle: 'Profile',
       summaryText:
-        'Software developer with experience since 2018 across Fullstack and Angular Frontend projects. Focused on fast user interfaces, maintainable code, and clean microservice integrations.',
+        'Software developer with experience since 2018 in Angular Frontend projects. Focused on fast user interfaces, maintainable code, and clean microservice integrations.',
       experienceTitle: 'Experience',
       presentBadge: 'Present',
       experience: [
         {
           company: 'Novatec',
-          role: 'Fullstack Developer',
+          role: 'Frontend Developer',
           period: '2023 – Present',
           current: true,
           description: 'Implementation and development of projects for a well-known automotive company in its after-sales service division.',

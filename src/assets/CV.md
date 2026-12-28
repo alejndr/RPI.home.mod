@@ -1,6 +1,6 @@
 ﻿# Ignacio Alejandro de la Maza Villalba
 
-Desarrollador Fullstack · Angular · TypeScript · REST APIs
+Desarrollador Frontend · Angular · TypeScript · REST APIs
 
 - Email: alejandro.iamv@gmail.com
 - LinkedIn: https://www.linkedin.com/in/alejandoiamv
@@ -8,7 +8,7 @@ Desarrollador Fullstack · Angular · TypeScript · REST APIs
 
 ## Experiencia
 
-- **Novatec (2023 – Actualidad):** Implementación de proyectos Fullstack.
+- **Novatec (2023 – Actualidad):** Implementación de proyectos Frontend.
 - **PFS Group (2020 – 2023):** Implementación y optimización de proyectos Frontend Angular orientados al ámbito asegurador (REST APIs, Micro Frontends, MVC).
 - **Viewnext (2020):** Bugfixing sobre aplicaciones orientadas a la sanidad pública.
 - **Full Speed Systems AG (2019 – 2020):** Administración y desarrollo de custom-scripts para el ERP de Oracle Netsuite.
