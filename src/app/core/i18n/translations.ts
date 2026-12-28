@@ -53,6 +53,8 @@ export interface TranslationSchema {
     stackTitle: string;
     highlightsTitle: string;
     highlights: Array<{ title: string; description: string }>;
+    aboutTitle: string;
+    aboutText: string;
   };
   cv: {
     title: string;
@@ -130,6 +132,9 @@ export const TRANSLATIONS: Record<Lang, TranslationSchema> = {
           description: 'Contenedores Docker, Nginx y despliegues en servidor propio sobre Raspberry Pi.',
         },
       ],
+      aboutTitle: 'Más allá del código',
+      aboutText:
+        'Soy de Málaga y, cuando cierro el editor, me encanta perderme en un buen libro —sobre todo de ciencia ficción y terror—, sacar a la mesa juegos de mesa densos y complejos o descubrir videojuegos poco conocidos. Tengo dos perros con los que disfruto saliendo a caminar por la naturaleza y, si hay que elegir comida, siempre me pierdo por la cocina japonesa y china.',
     },
     cv: {
       title: 'Ignacio Alejandro de la Maza Villalba',
@@ -277,6 +282,9 @@ export const TRANSLATIONS: Record<Lang, TranslationSchema> = {
           description: 'Docker containers, Nginx, and self-hosted deployments running on a Raspberry Pi.',
         },
       ],
+      aboutTitle: 'Beyond the code',
+      aboutText:
+        "I'm from Málaga, and when I close the editor I love getting lost in a good book—mostly science fiction and horror—setting up heavy, complex board games, or tracking down obscure video games. I have two dogs and enjoy taking them for long walks out in nature, and my go-to food will always be Japanese and Chinese cuisine.",
     },
     cv: {
       title: 'Ignacio Alejandro de la Maza Villalba',

@@ -16,34 +16,14 @@
     {{ languageService.t.home.summary }}
   </p>
 
-  <!-- CTA Buttons -->
-  <div class="mt-8 flex flex-wrap items-center justify-center gap-3">
-    <a
-      routerLink="/cv"
-      class="brand-gradient inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-semibold text-white shadow-md shadow-brand-purple/20 transition hover:scale-[1.02] hover:shadow-lg focus:outline-none focus:ring-2 focus:ring-brand-cyan focus:ring-offset-2 dark:focus:ring-offset-slate-950"
-    >
-      <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
-      </svg>
-      {{ languageService.t.home.ctaCv }}
-    </a>
-
-    <a
-      routerLink="/projects"
-      class="inline-flex items-center gap-2 rounded-full border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-6 py-3 text-sm font-semibold text-slate-700 dark:text-slate-200 transition hover:border-brand-purple hover:text-brand-purple dark:hover:border-brand-cyan dark:hover:text-brand-cyan"
-    >
-      {{ languageService.t.home.ctaProjects }}
-    </a>
-
-    <a
-      [href]="'mailto:' + email"
-      class="inline-flex items-center gap-2 rounded-full border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-6 py-3 text-sm font-semibold text-slate-700 dark:text-slate-200 transition hover:border-brand-purple hover:text-brand-purple dark:hover:border-brand-cyan dark:hover:text-brand-cyan"
-    >
-      <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-        <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
-      </svg>
-      {{ languageService.t.home.ctaContact }}
-    </a>
+  <!-- About Me / Beyond the code -->
+  <div class="mt-6 max-w-2xl rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/60 p-5 text-left shadow-sm sm:p-6">
+    <h2 class="text-base font-bold text-slate-900 dark:text-white">
+      {{ languageService.t.home.aboutTitle }}
+    </h2>
+    <p class="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+      {{ languageService.t.home.aboutText }}
+    </p>
   </div>
 </section>
 
